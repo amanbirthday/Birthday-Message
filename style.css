@@ -2155,5 +2155,24 @@ body::before {
             14px;
 
     }
+   /* FIX PHOTO BUTTON VISIBILITY */
+
+.photo-reveal {
+    width: min(92vw, 850px);
+    max-height: calc(100vh - 24px);
+    overflow-y: auto;
+    padding: 10px 8px 20px;
+}
+
+.photo-frame {
+    max-height: 38vh;
+}
+
+.photo-reveal .primary-button {
+    display: inline-block;
+    position: relative;
+    z-index: 51;
+    margin: 0 auto 8px;
+}
 
 }
